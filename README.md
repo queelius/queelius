@@ -14,6 +14,8 @@ Reliability theory, encrypted search, algebraic structures, complex networks.
 - [cognitive-mri-conversations](https://github.com/queelius/cognitive-mri-conversations) — network analysis of AI conversations (Complex Networks 2025)
 - [algebraic.dist](https://github.com/queelius/algebraic.dist) — algebra over distributions in R
 - [likelihood.model](https://github.com/queelius/likelihood.model) — composable likelihood framework
+- [research-records](https://github.com/queelius/research-records) — public index of verified mathematical formalizations, Zenodo DOIs, and reproducible research packets
+- [pequalnp-ledger](https://github.com/queelius/pequalnp-ledger) — Lean 4 circuit-complexity certificates and proof generators
 
 ## Digital Preservation
 
@@ -72,6 +74,9 @@ I build a lot of tooling for working with AI — Claude Code plugins, MCP server
 - [The Policy](https://github.com/queelius/the-policy) — literary SF: AI alignment, consciousness, emergence (published)
 - [Echoes of the Sublime](https://github.com/queelius/echoes-of-the-sublime) — philosophical horror: AI safety, cognitive bandwidth (~103k words)
 
-## Links
+## Contact & Links
 
-[ORCID](https://orcid.org/0000-0001-6443-9897) · [Scholar](https://scholar.google.com/citations?user=E9mnFzQAAAAJ) · [PyPI](https://pypi.org/user/queelius) · [Blog](https://metafunctor.com) · lex@metafunctor.com
+- **Name:** Alexander Richard Towell (Alexander Towell / Alex Towell; `queelius`, he/him)
+- **Affiliation:** PhD student in Computer Science (SIUC–SIUE cooperative program, advised at Southern Illinois University Edwardsville); MS Mathematics (SIUE, 2023); MS Computer Science (SIUE, 2015)
+- **Emails:** `lex@metafunctor.com` · `atowell@siue.edu` · `queelius@gmail.com`
+- **Profiles:** [ORCID](https://orcid.org/0000-0001-6443-9897) · [Google Scholar](https://scholar.google.com/citations?user=E9mnFzQAAAAJ) · [Blog](https://metafunctor.com) · [PyPI](https://pypi.org/user/queelius) · [R-universe](https://queelius.r-universe.dev) · [Bluesky](https://bsky.app/profile/queelius.bsky.social) · [Mastodon](https://mastodon.social/@queelius) · [X](https://x.com/queelius)
