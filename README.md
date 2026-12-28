@@ -47,18 +47,18 @@ Full list with DOIs and editions at [metafunctor.com/research/publications](http
 
 ## Digital Preservation
 
-I want what I make and collect to be readable in a hundred years. These are Unix-philosophy CLIs for owning your own data: plain formats, composable through pipes, and no dependency on services that might disappear.
+I want what I make and collect to be readable in a hundred years. These are Unix-philosophy CLIs for owning your own data: plain formats, composable through pipes, and no dependency on services that might disappear (see the [memex field guide](https://metafunctor.com/memex/)).
 
 | Tool | What |
 |------|------|
 | [longecho](https://github.com/queelius/longecho) | Self-describing, plaintext-first archival philosophy with graceful degradation. Self-similar: every source in a longecho is itself longecho, so site generation, search, and JSON export apply recursively. |
 | [arkiv](https://github.com/queelius/arkiv) | Universal data archive (longecho compliant) |
-| [repoindex](https://github.com/queelius/repoindex) | Git repo collection index |
 | [llm-memex](https://github.com/queelius/llm-memex) | All my AI conversations, searchable and queryable |
 | [bookmark-memex](https://github.com/queelius/bookmark-memex) | Bookmarks |
 | [mail-memex](https://github.com/queelius/mail-memex) | Email archives |
 | [photo-memex](https://github.com/queelius/photo-memex) | Photos |
 | [book-memex](https://github.com/queelius/book-memex) | Ebooks |
+| [hugo-memex](https://github.com/queelius/hugo-memex) | Hugo site content index and MCP server |
 | [chartfold](https://github.com/queelius/chartfold) | Personal health data from multiple EHR systems |
 | [deets](https://github.com/queelius/deets) | Personal metadata |
 | [jot](https://github.com/queelius/jot) | Notes and tasks |
