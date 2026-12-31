@@ -83,7 +83,7 @@ My thesis was about searching encrypted data without leaking queries. That resea
 
 ## Libraries
 
-**C++**: [disjoint_interval_set](https://github.com/queelius/disjoint_interval_set), [algebraic_hashing](https://github.com/queelius/algebraic_hashing), [sparse_spatial_hash](https://github.com/queelius/sparse_spatial_hash), [elementa](https://github.com/queelius/elementa), [limes](https://github.com/queelius/limes)
+**C++**: [stepanov](https://github.com/queelius/stepanov) (generic programming in the spirit of Alex Stepanov, now home to elementa, limes and a reconstruction of disjoint_interval_set), [algebraic_hashing](https://github.com/queelius/algebraic_hashing), [sparse_spatial_hash](https://github.com/queelius/sparse_spatial_hash)
 
 **R**: [algebraic.dist](https://github.com/queelius/algebraic.dist), [hypothesize](https://github.com/queelius/hypothesize) (CRAN), [likelihood.model](https://github.com/queelius/likelihood.model), [masked-causes-in-series-systems](https://github.com/queelius/masked-causes-in-series-systems), [nabla](https://github.com/queelius/nabla) (also on [R-universe](https://queelius.r-universe.dev))
 
